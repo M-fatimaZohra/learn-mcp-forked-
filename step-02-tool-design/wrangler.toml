@@ -1,0 +1,13 @@
+name = "learn-mcp-step-02"
+main = "src/index.ts"
+compatibility_date = "2026-12-06"
+
+# KV namespace for notes storage
+# TODO: Create namespace with: npx wrangler kv namespace create NOTES
+# Then replace "YOUR_KV_NAMESPACE_ID" with the actual ID
+[[kv_namespaces]]
+binding = "NOTES"
+id = "e513535bdd944495af24878264e69004"
+
+[observability]
+enabled = true
