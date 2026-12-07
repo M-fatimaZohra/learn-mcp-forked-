@@ -1,0 +1,11 @@
+name = "learn-mcp-step-03"
+main = "src/index.ts"
+compatibility_date = "2026-12-06"
+
+# KV namespace for notes storage (Step 03)
+[[kv_namespaces]]
+binding = "NOTES"
+id = "7618e66b09d44d008da182ca3dbf4b87"
+
+[observability]
+enabled = true
